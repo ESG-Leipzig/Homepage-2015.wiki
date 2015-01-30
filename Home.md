@@ -1,1 +1,1 @@
-Erste Seite
+[[Beispiel für den Inhalt einer statischen Seite]]
